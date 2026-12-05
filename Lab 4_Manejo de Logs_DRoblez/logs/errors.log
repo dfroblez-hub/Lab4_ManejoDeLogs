@@ -1,0 +1,6 @@
+2026-12-04 19:04:44 [ERROR]: Error simulado al consultar el usuario con ID 99
+2026-12-04 19:04:44 [ERROR]: Error no controlado en GET /users/99: Fallo simulado en la consulta del usuario 99
+2026-12-04 21:53:47 [ERROR]: Error simulado al consultar el usuario con ID 99
+2026-12-04 21:53:47 [ERROR]: Error no controlado en GET /users/99: Fallo simulado en la consulta del usuario 99
+2026-12-04 22:12:39 [ERROR]: Error simulado al consultar el usuario con ID 99
+2026-12-04 22:12:39 [ERROR]: Error no controlado en GET /users/99: Fallo simulado en la consulta del usuario 99

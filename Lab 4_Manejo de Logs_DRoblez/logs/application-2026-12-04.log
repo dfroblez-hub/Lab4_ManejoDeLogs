@@ -1,0 +1,74 @@
+2026-12-04 18:04:14 [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-04 18:15:22 [INFO]: Ruta raíz accedida
+2026-12-04 18:15:22 [HTTP]: GET / 200 - 1.967 ms
+2026-12-04 18:33:51 [INFO]: Consulta de la lista de usuarios
+2026-12-04 18:33:51 [HTTP]: GET /users 200 - 1.817 ms
+2026-12-04 18:43:01 [DEBUG]: Consulta de usuario con ID: 1
+2026-12-04 18:43:01 [HTTP]: GET /users/1 200 - 1.124 ms
+2026-12-04 18:51:22 [DEBUG]: Consulta de usuario con ID: abc
+2026-12-04 18:51:22 [WARN]: ID inválido recibido: abc
+2026-12-04 18:51:22 [HTTP]: GET /users/abc 400 - 0.995 ms
+2026-12-04 18:55:40 [DEBUG]: Consulta de usuario con ID: 5
+2026-12-04 18:55:40 [WARN]: Usuario no encontrado con ID: 5
+2026-12-04 18:55:40 [HTTP]: GET /users/5 404 - 0.795 ms
+2026-12-04 19:04:44 [DEBUG]: Consulta de usuario con ID: 99
+2026-12-04 19:04:44 [ERROR]: Error simulado al consultar el usuario con ID 99
+2026-12-04 19:04:44 [ERROR]: Error no controlado en GET /users/99: Fallo simulado en la consulta del usuario 99
+2026-12-04 19:04:44 [HTTP]: GET /users/99 500 - 2.920 ms
+2026-12-04 21:52:33 [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-04 21:53:30 [DEBUG]: Consulta de usuario con ID: 7
+2026-12-04 21:53:30 [WARN]: Usuario no encontrado con ID: 7
+2026-12-04 21:53:30 [HTTP]: GET /users/7 404 - 3.660 ms
+2026-12-04 21:53:41 [DEBUG]: Consulta de usuario con ID: 7
+2026-12-04 21:53:41 [WARN]: Usuario no encontrado con ID: 7
+2026-12-04 21:53:41 [HTTP]: GET /users/7 404 - 0.988 ms
+2026-12-04 21:53:47 [DEBUG]: Consulta de usuario con ID: 99
+2026-12-04 21:53:47 [ERROR]: Error simulado al consultar el usuario con ID 99
+2026-12-04 21:53:47 [ERROR]: Error no controlado en GET /users/99: Fallo simulado en la consulta del usuario 99
+2026-12-04 21:53:47 [HTTP]: GET /users/99 500 - 2.267 ms
+2026-12-04 22:08:04 [WARN]: 404 - Ruta no encontrada: GET /ruta-inexistente
+2026-12-04 22:08:04 [HTTP]: GET /ruta-inexistente 404 - 0.511 ms
+2026-12-04 22:12:12 [INFO]: Ruta raíz accedida
+2026-12-04 22:12:12 [HTTP]: GET / 200 - 0.763 ms
+2026-12-04 22:12:13 [INFO]: Ruta raíz accedida
+2026-12-04 22:12:13 [HTTP]: GET / 200 - 0.465 ms
+2026-12-04 22:12:16 [INFO]: Consulta de la lista de usuarios
+2026-12-04 22:12:16 [HTTP]: GET /users 200 - 0.492 ms
+2026-12-04 22:12:16 [INFO]: Consulta de la lista de usuarios
+2026-12-04 22:12:16 [HTTP]: GET /users 200 - 0.480 ms
+2026-12-04 22:12:17 [INFO]: Consulta de la lista de usuarios
+2026-12-04 22:12:17 [HTTP]: GET /users 200 - 0.471 ms
+2026-12-04 22:12:20 [DEBUG]: Consulta de usuario con ID: 1
+2026-12-04 22:12:20 [HTTP]: GET /users/1 200 - 0.524 ms
+2026-12-04 22:12:21 [DEBUG]: Consulta de usuario con ID: 1
+2026-12-04 22:12:21 [HTTP]: GET /users/1 200 - 0.486 ms
+2026-12-04 22:12:24 [DEBUG]: Consulta de usuario con ID: abc
+2026-12-04 22:12:24 [WARN]: ID inválido recibido: abc
+2026-12-04 22:12:24 [HTTP]: GET /users/abc 400 - 0.557 ms
+2026-12-04 22:12:27 [DEBUG]: Consulta de usuario con ID: 7
+2026-12-04 22:12:27 [WARN]: Usuario no encontrado con ID: 7
+2026-12-04 22:12:27 [HTTP]: GET /users/7 404 - 0.545 ms
+2026-12-04 22:12:30 [DEBUG]: Consulta de usuario con ID: 8
+2026-12-04 22:12:30 [WARN]: Usuario no encontrado con ID: 8
+2026-12-04 22:12:30 [HTTP]: GET /users/8 404 - 0.528 ms
+2026-12-04 22:12:35 [DEBUG]: Consulta de usuario con ID: 9
+2026-12-04 22:12:35 [WARN]: Usuario no encontrado con ID: 9
+2026-12-04 22:12:35 [HTTP]: GET /users/9 404 - 0.833 ms
+2026-12-04 22:12:39 [DEBUG]: Consulta de usuario con ID: 99
+2026-12-04 22:12:39 [ERROR]: Error simulado al consultar el usuario con ID 99
+2026-12-04 22:12:39 [ERROR]: Error no controlado en GET /users/99: Fallo simulado en la consulta del usuario 99
+2026-12-04 22:12:39 [HTTP]: GET /users/99 500 - 0.944 ms
+2026-12-04 22:12:43 [WARN]: 404 - Ruta no encontrada: GET /ruta-inexistente
+2026-12-04 22:12:43 [HTTP]: GET /ruta-inexistente 404 - 0.383 ms
+2026-12-04 22:52:08 [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-04 22:52:32 [INFO]: Resumen de logs generado desde application-2026-12-04.log
+2026-12-04 22:52:32 [HTTP]: GET /logs/resumen 200 - 14.677 ms
+2026-12-04 22:53:33 [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-04 22:53:48 [INFO]: Resumen de logs generado desde application-2026-12-04.log
+2026-12-04 22:53:48 [HTTP]: GET /logs/resumen 200 - 3.674 ms
+2026-12-04 22:55:25 [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-04 22:55:29 [INFO]: Resumen de logs generado desde application-2026-12-04.log
+2026-12-04 22:55:29 [HTTP]: GET /logs/resumen 200 - 3.538 ms
+2026-12-04 22:57:31 [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-04 22:57:34 [INFO]: Resumen de logs generado desde application-2026-12-04.log
+2026-12-04 22:57:34 [HTTP]: GET /logs/resumen 200 - 4.514 ms
